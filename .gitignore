@@ -222,3 +222,4 @@ __marimo__/
 gitignore
 data
 catboost_info
+.aider*
