@@ -218,5 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-.aider*
-catboost_info/
+
+gitignore
+data
+catboost_info
