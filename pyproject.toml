@@ -1,0 +1,45 @@
+[project]
+name = "adv-data"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "scipy",
+    "seaborn",
+    "plotly",
+    "scikit-learn",
+    "catboost",
+    "lightgbm",
+    "xgboost",
+    "shap",
+    "pre-commit",
+    "optuna",
+    "pyspark",
+    "mlflow",
+    "autogluon",
+    "jupyterlab",
+    "dvc[gdrive]",
+    "torch",
+    "umap-learn",
+    "gensim",
+    "sentence_transformers",
+    "celery",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
