@@ -15,6 +15,7 @@ dependencies = [
     "lightgbm",
     "xgboost",
     "shap",
+    "imbalanced-learn",
     "pre-commit",
     "optuna",
     "pyspark",
